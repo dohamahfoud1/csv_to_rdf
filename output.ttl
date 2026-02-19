@@ -1,0 +1,2518 @@
+@prefix ex: <http://example.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Electric_Vehicle_Population_Data_100777169 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53029970401.0"^^xsd:float ;
+    ex:City "Oak Harbor" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Island" ;
+    ex:DOL_Vehicle_ID 100777169 ;
+    ex:Electric_Range "239.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "10.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "NIRO" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98277.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNDCC3LG2K" ;
+    ex:Vehicle_Location "POINT (-122.64682 48.29077)" .
+
+ex:Electric_Vehicle_Population_Data_103655415 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033021905.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 103655415 ;
+    ex:Electric_Range "266.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC||CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "1.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2020 ;
+    ex:Postal_Code "98011.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA8L" ;
+    ex:Vehicle_Location "POINT (-122.20563 47.76144)" .
+
+ex:Electric_Vehicle_Population_Data_109369228 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035092600.0"^^xsd:float ;
+    ex:City "Port Orchard" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 109369228 ;
+    ex:Electric_Range "220.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "26.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98366.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA3K" ;
+    ex:Vehicle_Location "POINT (-122.63847 47.54103)" .
+
+ex:Electric_Vehicle_Population_Data_109673042 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033010001.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 109673042 ;
+    ex:Electric_Range "291.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "11.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL Y" ;
+    ex:Model_Year 2020 ;
+    ex:Postal_Code "98108.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJYGDEE5L" ;
+    ex:Vehicle_Location "POINT (-122.31449 47.53917)" .
+
+ex:Electric_Vehicle_Population_Data_127113479 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53067010520.0"^^xsd:float ;
+    ex:City "Olympia" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Thurston" ;
+    ex:DOL_Vehicle_ID 127113479 ;
+    ex:Electric_Range "239.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "22.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "NIRO" ;
+    ex:Model_Year 2020 ;
+    ex:Postal_Code "98502.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNDCC3LG8L" ;
+    ex:Vehicle_Location "POINT (-122.92333 47.03779)" .
+
+ex:Electric_Vehicle_Population_Data_127300211 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035091301.0"^^xsd:float ;
+    ex:City "Bremerton" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 127300211 ;
+    ex:Electric_Range "322.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "35.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2020 ;
+    ex:Postal_Code "98312.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EB3L" ;
+    ex:Vehicle_Location "POINT (-122.65223 47.57192)" .
+
+ex:Electric_Vehicle_Population_Data_131356970 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077000600.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 131356970 ;
+    ex:Electric_Range "215.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98902.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EBXJ" ;
+    ex:Vehicle_Location "POINT (-120.51904 46.59783)" .
+
+ex:Electric_Vehicle_Population_Data_142202959 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033000602.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 142202959 ;
+    ex:Electric_Range "87.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "46.0"^^xsd:float ;
+    ex:Make "FIAT" ;
+    ex:Model "500" ;
+    ex:Model_Year 2015 ;
+    ex:Postal_Code "98133.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "3C3CFFGEXF" ;
+    ex:Vehicle_Location "POINT (-122.33364 47.73709)" .
+
+ex:Electric_Vehicle_Population_Data_165573152 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061052607.0"^^xsd:float ;
+    ex:City "Lake Stevens" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 165573152 ;
+    ex:Electric_Range "73.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "44.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2012 ;
+    ex:Postal_Code "98258.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "JN1AZ0CP5C" ;
+    ex:Vehicle_Location "POINT (-122.06402 48.01497)" .
+
+ex:Electric_Vehicle_Population_Data_171506870 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077002801.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 171506870 ;
+    ex:Electric_Range "18.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "VOLVO" ;
+    ex:Model "XC90" ;
+    ex:Model_Year 2021 ;
+    ex:Postal_Code "98908.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "YV4BR0CL0M" ;
+    ex:Vehicle_Location "POINT (-120.60199 46.59817)" .
+
+ex:Electric_Vehicle_Population_Data_179246672 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077003400.0"^^xsd:float ;
+    ex:City "Selah" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Eligibility unknown as battery range has not been researched" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 179246672 ;
+    ex:Electric_Range "0.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "15.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL S" ;
+    ex:Model_Year 2021 ;
+    ex:Postal_Code "98942.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJSA1E68M" ;
+    ex:Vehicle_Location "POINT (-120.53145 46.65405)" .
+
+ex:Electric_Vehicle_Population_Data_180526216 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035080900.0"^^xsd:float ;
+    ex:City "Bremerton" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 180526216 ;
+    ex:Electric_Range "97.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "35.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "I3" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98312.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "WBY7Z8C55J" ;
+    ex:Vehicle_Location "POINT (-122.65223 47.57192)" .
+
+ex:Electric_Vehicle_Population_Data_182987143 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033022802.0"^^xsd:float ;
+    ex:City "Redmond" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 182987143 ;
+    ex:Electric_Range "84.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC||CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "48.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2014 ;
+    ex:Postal_Code "98052.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1N4AZ0CP3E" ;
+    ex:Vehicle_Location "POINT (-122.13158 47.67858)" .
+
+ex:Electric_Vehicle_Population_Data_190212991 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033006701.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 190212991 ;
+    ex:Electric_Range "220.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "36.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98109.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EB4K" ;
+    ex:Vehicle_Location "POINT (-122.35022 47.63824)" .
+
+ex:Electric_Vehicle_Population_Data_194021208 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061052607.0"^^xsd:float ;
+    ex:City "Lake Stevens" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 194021208 ;
+    ex:Electric_Range "14.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "44.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "530E" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98258.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "WBAJB1C56J" ;
+    ex:Vehicle_Location "POINT (-122.06402 48.01497)" .
+
+ex:Electric_Vehicle_Population_Data_198480047 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033032321.0"^^xsd:float ;
+    ex:City "Redmond" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 198480047 ;
+    ex:Electric_Range "151.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC||CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "45.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98052.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1N4AZ1CP0J" ;
+    ex:Vehicle_Location "POINT (-122.13158 47.67858)" .
+
+ex:Electric_Vehicle_Population_Data_204955873 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035091100.0"^^xsd:float ;
+    ex:City "Poulsbo" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 204955873 ;
+    ex:Electric_Range "150.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "23.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98370.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1N4AZ1CP3K" ;
+    ex:Vehicle_Location "POINT (-122.64681 47.73689)" .
+
+ex:Electric_Vehicle_Population_Data_211702123 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033029702.0"^^xsd:float ;
+    ex:City "Kent" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 211702123 ;
+    ex:Electric_Range "84.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC||CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "33.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2016 ;
+    ex:Postal_Code "98030.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1N4BZ0CP2G" ;
+    ex:Vehicle_Location "POINT (-122.19975 47.37483)" .
+
+ex:Electric_Vehicle_Population_Data_217707227 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035090102.0"^^xsd:float ;
+    ex:City "Kingston" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 217707227 ;
+    ex:Electric_Range "215.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "23.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98346.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EBXJ" ;
+    ex:Vehicle_Location "POINT (-122.4977 47.79802)" .
+
+ex:Electric_Vehicle_Population_Data_219311697 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035090400.0"^^xsd:float ;
+    ex:City "Silverdale" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 219311697 ;
+    ex:Electric_Range "220.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "23.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98383.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA5K" ;
+    ex:Vehicle_Location "POINT (-122.69275 47.65171)" .
+
+ex:Electric_Vehicle_Population_Data_220635992 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077000100.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 220635992 ;
+    ex:Electric_Range "215.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98901.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EB5J" ;
+    ex:Vehicle_Location "POINT (-120.50729 46.60464)" .
+
+ex:Electric_Vehicle_Population_Data_227411432 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033021702.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 227411432 ;
+    ex:Electric_Range "107.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC||CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "1.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2017 ;
+    ex:Postal_Code "98011.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1N4BZ0CP8H" ;
+    ex:Vehicle_Location "POINT (-122.20563 47.76144)" .
+
+ex:Electric_Vehicle_Population_Data_229482368 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061052008.0"^^xsd:float ;
+    ex:City "Mill Creek" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 229482368 ;
+    ex:Electric_Range "35.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "44.0"^^xsd:float ;
+    ex:Make "VOLVO" ;
+    ex:Model "XC60" ;
+    ex:Model_Year 2023 ;
+    ex:Postal_Code "98012.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "YV4H60DXXP" ;
+    ex:Vehicle_Location "POINT (-122.20105 47.84423)" .
+
+ex:Electric_Vehicle_Population_Data_229900534 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033000201.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 229900534 ;
+    ex:Electric_Range "13.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "46.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "X5" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98125.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5UXKT0C58J" ;
+    ex:Vehicle_Location "POINT (-122.30253 47.72656)" .
+
+ex:Electric_Vehicle_Population_Data_238694900 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061940001.0"^^xsd:float ;
+    ex:City "Marysville" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 238694900 ;
+    ex:Electric_Range "21.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "38.0"^^xsd:float ;
+    ex:Make "JEEP" ;
+    ex:Model "WRANGLER" ;
+    ex:Model_Year 2023 ;
+    ex:Postal_Code "98271.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1C4JJXP64P" ;
+    ex:Vehicle_Location "POINT (-122.17138 48.10433)" .
+
+ex:Electric_Vehicle_Population_Data_238708410 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077000700.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 238708410 ;
+    ex:Electric_Range "200.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL X" ;
+    ex:Model_Year 2016 ;
+    ex:Postal_Code "98902.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJXCAE45G" ;
+    ex:Vehicle_Location "POINT (-120.51904 46.59783)" .
+
+ex:Electric_Vehicle_Population_Data_252437846 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033000102.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 252437846 ;
+    ex:Electric_Range "84.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "46.0"^^xsd:float ;
+    ex:Make "NISSAN" ;
+    ex:Model "LEAF" ;
+    ex:Model_Year 2016 ;
+    ex:Postal_Code "98125.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1N4AZ0CPXG" ;
+    ex:Vehicle_Location "POINT (-122.30253 47.72656)" .
+
+ex:Electric_Vehicle_Population_Data_255975933 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53029971800.0"^^xsd:float ;
+    ex:City "Freeland" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Island" ;
+    ex:DOL_Vehicle_ID 255975933 ;
+    ex:Electric_Range "200.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "10.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL X" ;
+    ex:Model_Year 2017 ;
+    ex:Postal_Code "98249.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJXCBE48H" ;
+    ex:Vehicle_Location "POINT (-122.52664 48.00956)" .
+
+ex:Electric_Vehicle_Population_Data_264392369 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061051927.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 264392369 ;
+    ex:Electric_Range "39.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "21.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "X5" ;
+    ex:Model_Year 2024 ;
+    ex:Postal_Code "98012.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5UX43EU01R" ;
+    ex:Vehicle_Location "POINT (-122.20105 47.84423)" .
+
+ex:Electric_Vehicle_Population_Data_264786483 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033007503.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 264786483 ;
+    ex:Electric_Range "20.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "43.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "330E" ;
+    ex:Model_Year 2021 ;
+    ex:Postal_Code "98122.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "3MW5P9J00M" ;
+    ex:Vehicle_Location "POINT (-122.31009 47.60803)" .
+
+ex:Electric_Vehicle_Population_Data_265924557 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061052107.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Eligibility unknown as battery range has not been researched" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 265924557 ;
+    ex:Electric_Range "0.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "1.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL Y" ;
+    ex:Model_Year 2024 ;
+    ex:Postal_Code "98012.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "7SAYGAEE9R" ;
+    ex:Vehicle_Location "POINT (-122.20105 47.84423)" .
+
+ex:Electric_Vehicle_Population_Data_266067595 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061051934.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 266067595 ;
+    ex:Electric_Range "33.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "1.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "NIRO" ;
+    ex:Model_Year 2024 ;
+    ex:Postal_Code "98012.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNDCS3LF7R" ;
+    ex:Vehicle_Location "POINT (-122.20105 47.84423)" .
+
+ex:Electric_Vehicle_Population_Data_273024629 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077003400.0"^^xsd:float ;
+    ex:City "Selah" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 273024629 ;
+    ex:Electric_Range "33.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "15.0"^^xsd:float ;
+    ex:Make "HYUNDAI" ;
+    ex:Model "TUCSON" ;
+    ex:Model_Year 2024 ;
+    ex:Postal_Code "98942.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KM8JFDD26R" ;
+    ex:Vehicle_Location "POINT (-120.53145 46.65405)" .
+
+ex:Electric_Vehicle_Population_Data_274223239 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53067012531.0"^^xsd:float ;
+    ex:City "Yelm" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Thurston" ;
+    ex:DOL_Vehicle_ID 274223239 ;
+    ex:Electric_Range "220.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "2.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98597.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA6K" ;
+    ex:Vehicle_Location "POINT (-122.60735 46.94239)" .
+
+ex:Electric_Vehicle_Population_Data_274803588 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035090800.0"^^xsd:float ;
+    ex:City "Bainbridge Island" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 274803588 ;
+    ex:Electric_Range "239.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "23.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "NIRO" ;
+    ex:Model_Year 2020 ;
+    ex:Postal_Code "98110.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNDCE3LG9L" ;
+    ex:Vehicle_Location "POINT (-122.521 47.62732)" .
+
+ex:Electric_Vehicle_Population_Data_275199676 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53067012531.0"^^xsd:float ;
+    ex:City "Yelm" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Thurston" ;
+    ex:DOL_Vehicle_ID 275199676 ;
+    ex:Electric_Range "239.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "2.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "NIRO" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98597.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNDCE3LG5K" ;
+    ex:Vehicle_Location "POINT (-122.60735 46.94239)" .
+
+ex:Electric_Vehicle_Population_Data_278444183 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061051933.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 278444183 ;
+    ex:Electric_Range "28.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "1.0"^^xsd:float ;
+    ex:Make "AUDI" ;
+    ex:Model "Q5 E" ;
+    ex:Model_Year 2025 ;
+    ex:Postal_Code "98012.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "WA1E2AFY0S" ;
+    ex:Vehicle_Location "POINT (-122.20105 47.84423)" .
+
+ex:Electric_Vehicle_Population_Data_281729836 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077000700.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 281729836 ;
+    ex:Electric_Range "25.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "JEEP" ;
+    ex:Model "GRAND CHEROKEE" ;
+    ex:Model_Year 2023 ;
+    ex:Postal_Code "98902.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1C4RJYB6XP" ;
+    ex:Vehicle_Location "POINT (-120.51904 46.59783)" .
+
+ex:Electric_Vehicle_Population_Data_284602573 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077000902.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Eligibility unknown as battery range has not been researched" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 284602573 ;
+    ex:Electric_Range "0.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2025 ;
+    ex:Postal_Code "98908.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA3S" ;
+    ex:Vehicle_Location "POINT (-120.60199 46.59817)" .
+
+ex:Electric_Vehicle_Population_Data_284680070 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035092803.0"^^xsd:float ;
+    ex:City "Olalla" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 284680070 ;
+    ex:Electric_Range "220.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "26.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98359.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EB7K" ;
+    ex:Vehicle_Location "POINT (-122.54729 47.42602)" .
+
+ex:Electric_Vehicle_Population_Data_287952899 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077003400.0"^^xsd:float ;
+    ex:City "Selah" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 287952899 ;
+    ex:Electric_Range "39.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "15.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "X5" ;
+    ex:Model_Year 2024 ;
+    ex:Postal_Code "98942.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5UX43EU02R" ;
+    ex:Vehicle_Location "POINT (-120.53145 46.65405)" .
+
+ex:Electric_Vehicle_Population_Data_288283964 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035090800.0"^^xsd:float ;
+    ex:City "Bainbridge Island" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 288283964 ;
+    ex:Electric_Range "32.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "23.0"^^xsd:float ;
+    ex:Make "VOLVO" ;
+    ex:Model "XC90" ;
+    ex:Model_Year 2025 ;
+    ex:Postal_Code "98110.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "YV4H60PE2S" ;
+    ex:Vehicle_Location "POINT (-122.521 47.62732)" .
+
+ex:Electric_Vehicle_Population_Data_290605598 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061052107.0"^^xsd:float ;
+    ex:City "Bothell" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Not eligible due to low battery range" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 290605598 ;
+    ex:Electric_Range "29.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "1.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "OPTIMA" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98012.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNAGV4LD9J" ;
+    ex:Vehicle_Location "POINT (-122.20105 47.84423)" .
+
+ex:Electric_Vehicle_Population_Data_327927162 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033008800.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 327927162 ;
+    ex:Electric_Range "239.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "37.0"^^xsd:float ;
+    ex:Make "KIA" ;
+    ex:Model "NIRO" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98122.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "KNDCE3LG0K" ;
+    ex:Vehicle_Location "POINT (-122.31009 47.60803)" .
+
+ex:Electric_Vehicle_Population_Data_346556542 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033031207.0"^^xsd:float ;
+    ex:City "Auburn" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 346556542 ;
+    ex:Electric_Range "215.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC||CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "47.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98092.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA3J" ;
+    ex:Vehicle_Location "POINT (-122.18262 47.31825)" .
+
+ex:Electric_Vehicle_Population_Data_348224320 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53029970300.0"^^xsd:float ;
+    ex:City "Oak Harbor" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Island" ;
+    ex:DOL_Vehicle_ID 348224320 ;
+    ex:Electric_Range "53.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "10.0"^^xsd:float ;
+    ex:Make "CHEVROLET" ;
+    ex:Model "VOLT" ;
+    ex:Model_Year 2017 ;
+    ex:Postal_Code "98277.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "1G1RB6S56H" ;
+    ex:Vehicle_Location "POINT (-122.64682 48.29077)" .
+
+ex:Electric_Vehicle_Population_Data_474007551 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53035080400.0"^^xsd:float ;
+    ex:City "Bremerton" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Kitsap" ;
+    ex:DOL_Vehicle_ID 474007551 ;
+    ex:Electric_Range "97.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "23.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "I3" ;
+    ex:Model_Year 2018 ;
+    ex:Postal_Code "98310.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "WBY7Z8C59J" ;
+    ex:Vehicle_Location "POINT (-122.61136 47.5752)" .
+
+ex:Electric_Vehicle_Population_Data_478355391 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53061051922.0"^^xsd:float ;
+    ex:City "Lynnwood" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Snohomish" ;
+    ex:DOL_Vehicle_ID 478355391 ;
+    ex:Electric_Range "220.0"^^xsd:float ;
+    ex:Electric_Utility "PUGET SOUND ENERGY INC" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "21.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL 3" ;
+    ex:Model_Year 2019 ;
+    ex:Postal_Code "98036.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJ3E1EA7K" ;
+    ex:Vehicle_Location "POINT (-122.29245 47.82557)" .
+
+ex:Electric_Vehicle_Population_Data_8045817 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53077000401.0"^^xsd:float ;
+    ex:City "Yakima" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "Yakima" ;
+    ex:DOL_Vehicle_ID 8045817 ;
+    ex:Electric_Range "72.0"^^xsd:float ;
+    ex:Electric_Utility "PACIFICORP" ;
+    ex:Electric_Vehicle_Type "Plug-in Hybrid Electric Vehicle (PHEV)" ;
+    ex:Legislative_District "14.0"^^xsd:float ;
+    ex:Make "BMW" ;
+    ex:Model "I3" ;
+    ex:Model_Year 2014 ;
+    ex:Postal_Code "98908.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "WBY1Z4C51E" ;
+    ex:Vehicle_Location "POINT (-120.60199 46.59817)" .
+
+ex:Electric_Vehicle_Population_Data_8099885 a ex:Electric_Vehicle_Population_Data ;
+    ex:2020_Census_Tract "53033008401.0"^^xsd:float ;
+    ex:City "Seattle" ;
+    ex:Clean_Alternative_Fuel_Vehicle__CAFV__Eligibility "Clean Alternative Fuel Vehicle Eligible" ;
+    ex:County "King" ;
+    ex:DOL_Vehicle_ID 8099885 ;
+    ex:Electric_Range "293.0"^^xsd:float ;
+    ex:Electric_Utility "CITY OF SEATTLE - (WA)|CITY OF TACOMA - (WA)" ;
+    ex:Electric_Vehicle_Type "Battery Electric Vehicle (BEV)" ;
+    ex:Legislative_District "43.0"^^xsd:float ;
+    ex:Make "TESLA" ;
+    ex:Model "MODEL X" ;
+    ex:Model_Year 2020 ;
+    ex:Postal_Code "98104.0"^^xsd:float ;
+    ex:State "WA" ;
+    ex:VIN__1_10_ "5YJXCAE20L" ;
+    ex:Vehicle_Location "POINT (-122.32945 47.60357)" .
+
+ex:Healthcare_Dataset_BRandOn_coLLINS a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 77 ;
+    ex:Billing_Amount "16320.232447271888"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2019-07-19" ;
+    ex:Discharge_Date "2019-07-29" ;
+    ex:Doctor "Cameron Young" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Lopez PLC" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "BRandOn coLLINS" ;
+    ex:Room_Number 138 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_Bobby_JacksOn a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 30 ;
+    ex:Billing_Amount "18856.281305978155"^^xsd:float ;
+    ex:Blood_Type "B-" ;
+    ex:Date_of_Admission "2024-01-31" ;
+    ex:Discharge_Date "2024-02-02" ;
+    ex:Doctor "Matthew Smith" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Sons and Miller" ;
+    ex:Insurance_Provider "Blue Cross" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "Bobby JacksOn" ;
+    ex:Room_Number 328 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_CHRis_fRYe a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 58 ;
+    ex:Billing_Amount "36992.27368828386"^^xsd:float ;
+    ex:Blood_Type "A-" ;
+    ex:Date_of_Admission "2020-05-04" ;
+    ex:Discharge_Date "2020-05-13" ;
+    ex:Doctor "Heather Smith" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Nelson-Phillips" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "CHRis fRYe" ;
+    ex:Room_Number 413 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_CHrisTInA_MARtinez a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 20 ;
+    ex:Billing_Amount "45820.46272159459"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2021-12-28" ;
+    ex:Discharge_Date "2022-01-07" ;
+    ex:Doctor "Suzanne Thomas" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Powell Robinson and Valdez," ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "CHrisTInA MARtinez" ;
+    ex:Room_Number 277 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_CasSAndrA_Robinson a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 26 ;
+    ex:Billing_Amount "9380.325967528432"^^xsd:float ;
+    ex:Blood_Type "B-" ;
+    ex:Date_of_Admission "2021-12-19" ;
+    ex:Discharge_Date "2022-01-16" ;
+    ex:Doctor "Travis Parsons" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Espinoza-Stone" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "CasSAndrA Robinson" ;
+    ex:Room_Number 212 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_ChRISToPHEr_BRiGhT a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 48 ;
+    ex:Billing_Amount "17695.911622343818"^^xsd:float ;
+    ex:Blood_Type "B+" ;
+    ex:Date_of_Admission "2020-01-21" ;
+    ex:Discharge_Date "2020-02-09" ;
+    ex:Doctor "Gregory Smith" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Williams-Davis" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "ChRISToPHEr BRiGhT" ;
+    ex:Room_Number 295 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_ChRISTopher_BerG a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 58 ;
+    ex:Billing_Amount "19784.63106221073"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2021-05-23" ;
+    ex:Discharge_Date "2021-06-22" ;
+    ex:Doctor "Heather Day" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Padilla-Walker" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "ChRISTopher BerG" ;
+    ex:Room_Number 249 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_DAvID_AndErSON a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 25 ;
+    ex:Billing_Amount "45453.41854566515"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2021-01-07" ;
+    ex:Discharge_Date "2021-01-26" ;
+    ex:Doctor "Emma Allison" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Sons and Cox" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "DAvID AndErSON" ;
+    ex:Room_Number 228 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_DEnIse_ToRRES a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 33 ;
+    ex:Billing_Amount "4397.776995413336"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2019-10-14" ;
+    ex:Discharge_Date "2019-10-19" ;
+    ex:Doctor "Laura Myers" ;
+    ex:Gender "Male" ;
+    ex:Hospital "LLC Martin" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "DEnIse ToRRES" ;
+    ex:Room_Number 481 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_DaNnY_sMitH a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 76 ;
+    ex:Billing_Amount "27955.096078842456"^^xsd:float ;
+    ex:Blood_Type "A-" ;
+    ex:Date_of_Admission "2022-09-22" ;
+    ex:Discharge_Date "2022-10-07" ;
+    ex:Doctor "Tiffany Mitchell" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Cook PLC" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "DaNnY sMitH" ;
+    ex:Room_Number 205 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_EMILY_JOHNSOn a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 36 ;
+    ex:Billing_Amount "48145.11095104189"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2023-12-20" ;
+    ex:Discharge_Date "2023-12-24" ;
+    ex:Doctor "Taylor Newton" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Nunez-Humphrey" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "EMILY JOHNSOn" ;
+    ex:Room_Number 389 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_Erin_oRTEga a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 43 ;
+    ex:Billing_Amount "21185.953530394218"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2023-05-24" ;
+    ex:Discharge_Date "2023-06-03" ;
+    ex:Doctor "Heather Garcia" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Lopez-Phillips" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "Erin oRTEga" ;
+    ex:Room_Number 494 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_JASmINe_aGuIlaR a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 82 ;
+    ex:Billing_Amount "50119.222791548505"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2020-07-01" ;
+    ex:Discharge_Date "2020-07-14" ;
+    ex:Doctor "Daniel Ferguson" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Sons Rich and" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "JASmINe aGuIlaR" ;
+    ex:Room_Number 316 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_JAmES_pattERson a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 23 ;
+    ex:Billing_Amount "25835.323594688223"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2019-11-03" ;
+    ex:Discharge_Date "2019-11-29" ;
+    ex:Doctor "Kristina Frazier" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Cruz-Santiago" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Arthritis" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "JAmES pattERson" ;
+    ex:Room_Number 108 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_KAThEriNE_SmiTH a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 26 ;
+    ex:Billing_Amount "21784.44507072369"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2021-06-09" ;
+    ex:Discharge_Date "2021-07-01" ;
+    ex:Doctor "Mary Logan" ;
+    ex:Gender "Female" ;
+    ex:Hospital "and Mcclure White Boone," ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "KAThEriNE SmiTH" ;
+    ex:Room_Number 410 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_KatHRYn_StewArt a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 58 ;
+    ex:Billing_Amount "5998.10290819591"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2022-05-12" ;
+    ex:Discharge_Date "2022-06-10" ;
+    ex:Doctor "Vanessa Newton" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Clark-Mayo" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Arthritis" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "KatHRYn StewArt" ;
+    ex:Room_Number 327 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_LesLie_TErRy a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 62 ;
+    ex:Billing_Amount "33643.327286577885"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2019-08-20" ;
+    ex:Discharge_Date "2019-08-26" ;
+    ex:Doctor "Samantha Davies" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Kim Inc" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "LesLie TErRy" ;
+    ex:Room_Number 265 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_LuKE_BuRgEss a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 34 ;
+    ex:Billing_Amount "18843.02301783416"^^xsd:float ;
+    ex:Blood_Type "A-" ;
+    ex:Date_of_Admission "2021-03-04" ;
+    ex:Discharge_Date "2021-03-14" ;
+    ex:Doctor "Justin Moore Jr." ;
+    ex:Gender "Female" ;
+    ex:Hospital "Houston PLC" ;
+    ex:Insurance_Provider "Blue Cross" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "LuKE BuRgEss" ;
+    ex:Room_Number 260 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_MS__nAtalIE_gAMble a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 46 ;
+    ex:Billing_Amount "12263.357425021362"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2023-01-01" ;
+    ex:Discharge_Date "2023-01-11" ;
+    ex:Doctor "Maria Dougherty" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Cline-Williams" ;
+    ex:Insurance_Provider "Blue Cross" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "MS. nAtalIE gAMble" ;
+    ex:Room_Number 465 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_MaRy_hUNter a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 38 ;
+    ex:Billing_Amount "32643.299353277187"^^xsd:float ;
+    ex:Blood_Type "O-" ;
+    ex:Date_of_Admission "2021-01-03" ;
+    ex:Discharge_Date "2021-01-16" ;
+    ex:Doctor "Jared Bruce Jr." ;
+    ex:Gender "Female" ;
+    ex:Hospital "Gardner-Miller" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "MaRy hUNter" ;
+    ex:Room_Number 223 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_Mr__eRiC_Lane a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 49 ;
+    ex:Billing_Amount "25966.328610220968"^^xsd:float ;
+    ex:Blood_Type "A-" ;
+    ex:Date_of_Admission "2022-06-24" ;
+    ex:Discharge_Date "2022-07-18" ;
+    ex:Doctor "Matthew Thomas" ;
+    ex:Gender "Female" ;
+    ex:Hospital "and Howell Brooks, Rogers" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "Mr. eRiC Lane" ;
+    ex:Room_Number 418 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_NIcOlE_LUcErO a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 70 ;
+    ex:Billing_Amount "48290.69340736419"^^xsd:float ;
+    ex:Blood_Type "O-" ;
+    ex:Date_of_Admission "2022-03-12" ;
+    ex:Discharge_Date "2022-03-29" ;
+    ex:Doctor "Christine Johnson" ;
+    ex:Gender "Female" ;
+    ex:Hospital "and Garcia Morris Cunningham," ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "NIcOlE LUcErO" ;
+    ex:Room_Number 113 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_NicOlE_RodriGUEz a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 30 ;
+    ex:Billing_Amount "8408.94935429195"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2020-01-17" ;
+    ex:Discharge_Date "2020-02-10" ;
+    ex:Doctor "Lynn Young" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Poole Inc" ;
+    ex:Insurance_Provider "Blue Cross" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "NicOlE RodriGUEz" ;
+    ex:Room_Number 285 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_PAUl_hEndERsOn a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 72 ;
+    ex:Billing_Amount "33211.29541901202"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2020-05-15" ;
+    ex:Discharge_Date "2020-06-08" ;
+    ex:Doctor "Stephanie Kramer" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Wilson Group" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "PAUl hEndERsOn" ;
+    ex:Room_Number 109 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_PAmela_fErNanDeZ a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 57 ;
+    ex:Billing_Amount "32973.94083296627"^^xsd:float ;
+    ex:Blood_Type "B-" ;
+    ex:Date_of_Admission "2021-01-17" ;
+    ex:Discharge_Date "2021-01-29" ;
+    ex:Doctor "Emily Taylor" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Walton-Meyer" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "PAmela fErNanDeZ" ;
+    ex:Room_Number 272 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_PeTER_fiTzgeRaLd a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 73 ;
+    ex:Billing_Amount "19746.83200760437"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2020-05-15" ;
+    ex:Discharge_Date "2020-05-20" ;
+    ex:Doctor "Angela Contreras" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Garner-Bowman" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "PeTER fiTzgeRaLd" ;
+    ex:Room_Number 162 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_ThOMAS_MartInEZ a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 34 ;
+    ex:Billing_Amount "47909.12880987492"^^xsd:float ;
+    ex:Blood_Type "B-" ;
+    ex:Date_of_Admission "2019-08-18" ;
+    ex:Discharge_Date "2019-09-01" ;
+    ex:Doctor "Jacob Huynh" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Hart Ltd" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "ThOMAS MartInEZ" ;
+    ex:Room_Number 371 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_ThomAS_morsE a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 81 ;
+    ex:Billing_Amount "35633.95545438785"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2020-01-27" ;
+    ex:Discharge_Date "2020-02-09" ;
+    ex:Doctor "Jennifer Carter" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Meadows Group" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "ThomAS morsE" ;
+    ex:Room_Number 196 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_WilLIAM_cOOPEr a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 78 ;
+    ex:Billing_Amount "17993.226200015546"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2023-05-18" ;
+    ex:Discharge_Date "2023-06-15" ;
+    ex:Doctor "John Hartman" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Group Duncan" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Arthritis" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "WilLIAM cOOPEr" ;
+    ex:Room_Number 245 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_aaRon_MARtiNeZ a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 38 ;
+    ex:Billing_Amount "7999.586879604188"^^xsd:float ;
+    ex:Blood_Type "A-" ;
+    ex:Date_of_Admission "2023-08-13" ;
+    ex:Discharge_Date "2023-09-05" ;
+    ex:Doctor "Douglas Mayo" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Lyons-Blair" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "aaRon MARtiNeZ" ;
+    ex:Room_Number 288 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_adrIENNE_bEll a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 43 ;
+    ex:Billing_Amount "14238.317813937623"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2022-09-19" ;
+    ex:Discharge_Date "2022-10-09" ;
+    ex:Doctor "Kathleen Hanna" ;
+    ex:Gender "Female" ;
+    ex:Hospital "White-White" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "adrIENNE bEll" ;
+    ex:Room_Number 458 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_andrEw_waTtS a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 28 ;
+    ex:Billing_Amount "37909.78240987528"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2020-11-18" ;
+    ex:Discharge_Date "2020-12-18" ;
+    ex:Doctor "Kevin Wells" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Hernandez Rogers and Vang," ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "andrEw waTtS" ;
+    ex:Room_Number 450 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_bROOkE_brady a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 44 ;
+    ex:Billing_Amount "40701.599227308754"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2021-10-08" ;
+    ex:Discharge_Date "2021-10-13" ;
+    ex:Doctor "Roberta Stewart" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Morris-Arellano" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "bROOkE brady" ;
+    ex:Room_Number 182 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_cathy_sMaLl a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 51 ;
+    ex:Billing_Amount "26786.52955531129"^^xsd:float ;
+    ex:Blood_Type "O-" ;
+    ex:Date_of_Admission "2023-12-23" ;
+    ex:Discharge_Date "2024-01-19" ;
+    ex:Doctor "Wendy Glenn" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Brown, and Jones Weaver" ;
+    ex:Insurance_Provider "Blue Cross" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "cathy sMaLl" ;
+    ex:Room_Number 401 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_chRIsTOpHEr_CHaPmAN a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 31 ;
+    ex:Billing_Amount "29615.441863646167"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2021-12-01" ;
+    ex:Discharge_Date "2021-12-09" ;
+    ex:Doctor "Emily Patterson" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Ltd Schwartz" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "chRIsTOpHEr CHaPmAN" ;
+    ex:Room_Number 211 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_chRiSTOPHer_LEe a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 74 ;
+    ex:Billing_Amount "49943.27849878726"^^xsd:float ;
+    ex:Blood_Type "B-" ;
+    ex:Date_of_Admission "2021-09-15" ;
+    ex:Discharge_Date "2021-10-05" ;
+    ex:Doctor "William Reynolds" ;
+    ex:Gender "Female" ;
+    ex:Hospital "PLC Young" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "chRiSTOPHer LEe" ;
+    ex:Room_Number 478 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_connOR_HANsEn a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 75 ;
+    ex:Billing_Amount "43282.28335770435"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2019-12-12" ;
+    ex:Discharge_Date "2019-12-28" ;
+    ex:Doctor "Kenneth Fletcher" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Powers Miller, and Flores" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "connOR HANsEn" ;
+    ex:Room_Number 134 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_dANIEL_schmIdt a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 63 ;
+    ex:Billing_Amount "23762.203579059587"^^xsd:float ;
+    ex:Blood_Type "B+" ;
+    ex:Date_of_Admission "2022-11-15" ;
+    ex:Discharge_Date "2022-11-22" ;
+    ex:Doctor "Denise Galloway" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Hammond Ltd" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "dANIEL schmIdt" ;
+    ex:Room_Number 465 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_dR__EilEEn_thomPsoN a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 59 ;
+    ex:Billing_Amount "25250.05242821613"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2021-08-02" ;
+    ex:Discharge_Date "2021-08-12" ;
+    ex:Doctor "Donna Martinez MD" ;
+    ex:Gender "Male" ;
+    ex:Hospital "and Sons Smith" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "dR. EilEEn thomPsoN" ;
+    ex:Room_Number 119 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_edwArD_EDWaRDs a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 21 ;
+    ex:Billing_Amount "19580.87234486093"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2020-11-03" ;
+    ex:Discharge_Date "2020-11-15" ;
+    ex:Doctor "Kelly Olson" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Group Middleton" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "edwArD EDWaRDs" ;
+    ex:Room_Number 389 ;
+    ex:Test_Results "Inconclusive" .
+
+ex:Healthcare_Dataset_haley_perkins a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 63 ;
+    ex:Billing_Amount "24499.847903736576"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2020-06-23" ;
+    ex:Discharge_Date "2020-07-14" ;
+    ex:Doctor "Erica Spencer" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Cervantes-Wells" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Arthritis" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "haley perkins" ;
+    ex:Room_Number 114 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_jOSHUA_OLiVer a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 63 ;
+    ex:Billing_Amount "5767.011053816016"^^xsd:float ;
+    ex:Blood_Type "B+" ;
+    ex:Date_of_Admission "2023-10-03" ;
+    ex:Discharge_Date "2023-10-12" ;
+    ex:Doctor "Brandy Mitchell" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Guerrero-Boone" ;
+    ex:Insurance_Provider "Aetna" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "jOSHUA OLiVer" ;
+    ex:Room_Number 293 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_kyLE_bEnneTT a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 22 ;
+    ex:Billing_Amount "28051.499483946325"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2023-09-09" ;
+    ex:Discharge_Date "2023-09-23" ;
+    ex:Doctor "John Smith" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Knight and Nguyen, Riggs" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Hypertension" ;
+    ex:Medication "Ibuprofen" ;
+    ex:Name "kyLE bEnneTT" ;
+    ex:Room_Number 157 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_lYNn_MaRtinez a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 65 ;
+    ex:Billing_Amount "45585.8865599394"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2022-10-12" ;
+    ex:Discharge_Date "2022-11-02" ;
+    ex:Doctor "Daniel Murphy" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Group Armstrong" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "lYNn MaRtinez" ;
+    ex:Room_Number 300 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_mIchElLe_daniELs a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 72 ;
+    ex:Billing_Amount "12576.795609050234"^^xsd:float ;
+    ex:Blood_Type "O+" ;
+    ex:Date_of_Admission "2020-04-19" ;
+    ex:Discharge_Date "2020-04-22" ;
+    ex:Doctor "John Duncan" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Schaefer-Porter" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "mIchElLe daniELs" ;
+    ex:Room_Number 394 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_mRS__jamiE_cAMPBELl a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 38 ;
+    ex:Billing_Amount "17440.465444124675"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2020-03-08" ;
+    ex:Discharge_Date "2020-04-02" ;
+    ex:Doctor "Justin Kim" ;
+    ex:Gender "Male" ;
+    ex:Hospital "Torres, and Harrison Jones" ;
+    ex:Insurance_Provider "Cigna" ;
+    ex:Medical_Condition "Obesity" ;
+    ex:Medication "Paracetamol" ;
+    ex:Name "mRS. jamiE cAMPBELl" ;
+    ex:Room_Number 449 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_mr__KenNEth_MoORE a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Emergency" ;
+    ex:Age 34 ;
+    ex:Billing_Amount "18834.80134117836"^^xsd:float ;
+    ex:Blood_Type "A+" ;
+    ex:Date_of_Admission "2022-06-21" ;
+    ex:Discharge_Date "2022-06-30" ;
+    ex:Doctor "James Ellis" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Serrano-Dixon" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Diabetes" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "mr. KenNEth MoORE" ;
+    ex:Room_Number 157 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_pAUL_wILLiAmS a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 81 ;
+    ex:Billing_Amount "42684.55888455027"^^xsd:float ;
+    ex:Blood_Type "AB-" ;
+    ex:Date_of_Admission "2020-08-23" ;
+    ex:Discharge_Date "2020-09-08" ;
+    ex:Doctor "Kristin Martinez" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Gates Brown, and Stuart" ;
+    ex:Insurance_Provider "Medicare" ;
+    ex:Medical_Condition "Cancer" ;
+    ex:Medication "Penicillin" ;
+    ex:Name "pAUL wILLiAmS" ;
+    ex:Room_Number 328 ;
+    ex:Test_Results "Abnormal" .
+
+ex:Healthcare_Dataset_rObeRt_bAuer a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Urgent" ;
+    ex:Age 68 ;
+    ex:Billing_Amount "33207.706633729606"^^xsd:float ;
+    ex:Blood_Type "AB+" ;
+    ex:Date_of_Admission "2020-05-22" ;
+    ex:Discharge_Date "2020-06-19" ;
+    ex:Doctor "Theresa Freeman" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Rivera-Gutierrez" ;
+    ex:Insurance_Provider "UnitedHealthcare" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Lipitor" ;
+    ex:Name "rObeRt bAuer" ;
+    ex:Room_Number 309 ;
+    ex:Test_Results "Normal" .
+
+ex:Healthcare_Dataset_tIMOTHY_burNs a ex:Healthcare_Dataset ;
+    ex:Admission_Type "Elective" ;
+    ex:Age 67 ;
+    ex:Billing_Amount "42.5145885533243"^^xsd:float ;
+    ex:Blood_Type "A-" ;
+    ex:Date_of_Admission "2023-06-28" ;
+    ex:Discharge_Date "2023-07-02" ;
+    ex:Doctor "Krista Smith" ;
+    ex:Gender "Female" ;
+    ex:Hospital "Jones LLC" ;
+    ex:Insurance_Provider "Blue Cross" ;
+    ex:Medical_Condition "Asthma" ;
+    ex:Medication "Aspirin" ;
+    ex:Name "tIMOTHY burNs" ;
+    ex:Room_Number 115 ;
+    ex:Test_Results "Normal" .
+
+ex:Train_Stations_Europe_1 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 1 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "44.08179"^^xsd:float ;
+    ex:longitude "6.001625"^^xsd:float ;
+    ex:name "Château-Arnoux – St-Auban" ;
+    ex:name_norm "Chateau-Arnoux - St-Auban" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_10 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 10 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "43.776486"^^xsd:float ;
+    ex:longitude "7.504349"^^xsd:float ;
+    ex:name "Menton" ;
+    ex:name_norm "Menton" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_11 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 11 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "43.774444"^^xsd:float ;
+    ex:longitude "7.4933"^^xsd:float ;
+    ex:name "Menton" ;
+    ex:name_norm "Menton" ;
+    ex:parent_station_id "10.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775648.0"^^xsd:float .
+
+ex:Train_Stations_Europe_12 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 12 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "43.785202"^^xsd:float ;
+    ex:longitude "7.517297"^^xsd:float ;
+    ex:name "Menton – Garavan" ;
+    ex:name_norm "Menton - Garavan" ;
+    ex:parent_station_id "10.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775649.0"^^xsd:float .
+
+ex:Train_Stations_Europe_16 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 16 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:name "Vievola" ;
+    ex:name_norm "Vievola" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_17 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 17 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:name "Vievola" ;
+    ex:name_norm "Vievola" ;
+    ex:parent_station_id "16.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8300618.0"^^xsd:float .
+
+ex:Train_Stations_Europe_18 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 18 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "44.112556"^^xsd:float ;
+    ex:longitude "7.562798"^^xsd:float ;
+    ex:name "Vievola" ;
+    ex:name_norm "Vievola" ;
+    ex:parent_station_id "16.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775689.0"^^xsd:float .
+
+ex:Train_Stations_Europe_19 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 19 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "43.523903"^^xsd:float ;
+    ex:longitude "6.941313"^^xsd:float ;
+    ex:name "Mandelieu-la-Napoule" ;
+    ex:name_norm "Mandelieu-la-Napoule" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775759.0"^^xsd:float .
+
+ex:Train_Stations_Europe_2 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 2 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "44.061565"^^xsd:float ;
+    ex:longitude "5.997373"^^xsd:float ;
+    ex:name "Château-Arnoux – St-Auban" ;
+    ex:name_norm "Chateau-Arnoux - St-Auban" ;
+    ex:parent_station_id "1.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775123.0"^^xsd:float .
+
+ex:Train_Stations_Europe_23 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 23 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "44.55"^^xsd:float ;
+    ex:longitude "2.25"^^xsd:float ;
+    ex:name "Decazeville" ;
+    ex:name_norm "Decazeville" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_24 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 24 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "44.561434"^^xsd:float ;
+    ex:longitude "2.255896"^^xsd:float ;
+    ex:name "Decazeville Centre" ;
+    ex:name_norm "Decazeville Centre" ;
+    ex:parent_station_id "23.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761367.0"^^xsd:float .
+
+ex:Train_Stations_Europe_25 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 25 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "44.555568"^^xsd:float ;
+    ex:longitude "2.218258"^^xsd:float ;
+    ex:name "Viviez – Decazeville" ;
+    ex:name_norm "Viviez - Decazeville" ;
+    ex:parent_station_id "23.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761366.0"^^xsd:float .
+
+ex:Train_Stations_Europe_26 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 26 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "44.555635"^^xsd:float ;
+    ex:longitude "2.263741"^^xsd:float ;
+    ex:name "Decazeville Fontvergne" ;
+    ex:name_norm "Decazeville Fontvergne" ;
+    ex:parent_station_id "23.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761369.0"^^xsd:float .
+
+ex:Train_Stations_Europe_27 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 27 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "48.833333"^^xsd:float ;
+    ex:longitude "-1.033333"^^xsd:float ;
+    ex:name "St-Sever Calvados" ;
+    ex:name_norm "St-Sever Calvados" ;
+    ex:parent_station_id "29.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_28 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 28 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "48.839517"^^xsd:float ;
+    ex:longitude "-1.049283"^^xsd:float ;
+    ex:name "St-Sever Centre" ;
+    ex:name_norm "St-Sever Centre" ;
+    ex:parent_station_id "29.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8741929.0"^^xsd:float .
+
+ex:Train_Stations_Europe_29 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 29 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "48.843608"^^xsd:float ;
+    ex:longitude "-1.051698"^^xsd:float ;
+    ex:name "St-Sever Calvados" ;
+    ex:name_norm "St-Sever Calvados" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8744771.0"^^xsd:float .
+
+ex:Train_Stations_Europe_3 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 3 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "44.063863"^^xsd:float ;
+    ex:longitude "6.011248"^^xsd:float ;
+    ex:name "Château-Arnoux Mairie" ;
+    ex:name_norm "Chateau-Arnoux Mairie" ;
+    ex:parent_station_id "1.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775122.0"^^xsd:float .
+
+ex:Train_Stations_Europe_30 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 30 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "48.83897"^^xsd:float ;
+    ex:longitude "-0.88928"^^xsd:float ;
+    ex:name "Vire" ;
+    ex:name_norm "Vire" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_31 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 31 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "48.837638"^^xsd:float ;
+    ex:longitude "-0.880538"^^xsd:float ;
+    ex:name "Vire Centre" ;
+    ex:name_norm "Vire Centre" ;
+    ex:parent_station_id "30.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8744816.0"^^xsd:float .
+
+ex:Train_Stations_Europe_32 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 32 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "48.846329"^^xsd:float ;
+    ex:longitude "-0.882884"^^xsd:float ;
+    ex:name "Vire" ;
+    ex:name_norm "Vire" ;
+    ex:parent_station_id "30.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8744815.0"^^xsd:float .
+
+ex:Train_Stations_Europe_33 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 33 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "46.3"^^xsd:float ;
+    ex:longitude "-1.0"^^xsd:float ;
+    ex:name "Marans" ;
+    ex:name_norm "Marans" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_34 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 34 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "46.290815"^^xsd:float ;
+    ex:longitude "-0.979212"^^xsd:float ;
+    ex:name "Marans Centre" ;
+    ex:name_norm "Marans Centre" ;
+    ex:parent_station_id "33.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8738988.0"^^xsd:float .
+
+ex:Train_Stations_Europe_35 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 35 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "46.30433"^^xsd:float ;
+    ex:longitude "-1.00127"^^xsd:float ;
+    ex:name "Marans" ;
+    ex:name_norm "Marans" ;
+    ex:parent_station_id "33.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8748506.0"^^xsd:float .
+
+ex:Train_Stations_Europe_36 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 36 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "45.440709"^^xsd:float ;
+    ex:longitude "1.570274"^^xsd:float ;
+    ex:name "Uzerche" ;
+    ex:name_norm "Uzerche" ;
+    ex:parent_station_id "5607.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8759420.0"^^xsd:float .
+
+ex:Train_Stations_Europe_38 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 38 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "47.32337"^^xsd:float ;
+    ex:longitude "5.027208"^^xsd:float ;
+    ex:name "Dijon Ville" ;
+    ex:name_norm "Dijon Ville" ;
+    ex:parent_station_id "1782.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8771304.0"^^xsd:float .
+
+ex:Train_Stations_Europe_4 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 4 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "44.35"^^xsd:float ;
+    ex:longitude "6.35"^^xsd:float ;
+    ex:name "Digne-les-Bains" ;
+    ex:name_norm "Digne-les-Bains" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_40 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 40 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "48.7"^^xsd:float ;
+    ex:longitude "-3.166667"^^xsd:float ;
+    ex:name "Pontrieux" ;
+    ex:name_norm "Pontrieux" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_41 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 41 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "48.698036"^^xsd:float ;
+    ex:longitude "-3.164496"^^xsd:float ;
+    ex:name "Pontrieux Halte" ;
+    ex:name_norm "Pontrieux Halte" ;
+    ex:parent_station_id "40.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8747383.0"^^xsd:float .
+
+ex:Train_Stations_Europe_42 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 42 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "48.705644"^^xsd:float ;
+    ex:longitude "-3.157428"^^xsd:float ;
+    ex:name "Pontrieux" ;
+    ex:name_norm "Pontrieux" ;
+    ex:parent_station_id "40.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8747384.0"^^xsd:float .
+
+ex:Train_Stations_Europe_43 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 43 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "49.216163"^^xsd:float ;
+    ex:longitude "5.971461"^^xsd:float ;
+    ex:name "Auboué" ;
+    ex:name_norm "Auboue" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8719168.0"^^xsd:float .
+
+ex:Train_Stations_Europe_44 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 44 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "45.187408"^^xsd:float ;
+    ex:longitude "0.707879"^^xsd:float ;
+    ex:name "Périgueux" ;
+    ex:name_norm "Perigueux" ;
+    ex:parent_station_id "4957.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8759500.0"^^xsd:float .
+
+ex:Train_Stations_Europe_45 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 45 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "47.247019"^^xsd:float ;
+    ex:longitude "6.022003"^^xsd:float ;
+    ex:name "Besançon Viotte" ;
+    ex:name_norm "Besancon Viotte" ;
+    ex:parent_station_id "5029.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8771800.0"^^xsd:float .
+
+ex:Train_Stations_Europe_47 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 47 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "48.093363"^^xsd:float ;
+    ex:longitude "-4.330373"^^xsd:float ;
+    ex:name "Douarnenez Office de Tourisme" ;
+    ex:name_norm "Douarnenez Office de Tourisme" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8747990.0"^^xsd:float .
+
+ex:Train_Stations_Europe_50 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 50 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "47.866667"^^xsd:float ;
+    ex:longitude "-3.916667"^^xsd:float ;
+    ex:name "Concarneau" ;
+    ex:name_norm "Concarneau" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_51 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 51 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "47.867055"^^xsd:float ;
+    ex:longitude "-3.927593"^^xsd:float ;
+    ex:name "Concarneau Port" ;
+    ex:name_norm "Concarneau Port" ;
+    ex:parent_station_id "50.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8747989.0"^^xsd:float .
+
+ex:Train_Stations_Europe_52 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 52 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "47.877671"^^xsd:float ;
+    ex:longitude "-3.920531"^^xsd:float ;
+    ex:name "Concarneau" ;
+    ex:name_norm "Concarneau" ;
+    ex:parent_station_id "50.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8747438.0"^^xsd:float .
+
+ex:Train_Stations_Europe_55 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 55 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "49.266667"^^xsd:float ;
+    ex:longitude "6.35"^^xsd:float ;
+    ex:name "Aboncourt" ;
+    ex:name_norm "Aboncourt" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8719140.0"^^xsd:float .
+
+ex:Train_Stations_Europe_56 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 56 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "45.566667"^^xsd:float ;
+    ex:longitude "6.25"^^xsd:float ;
+    ex:name "Aiton – Bourgneuf" ;
+    ex:name_norm "Aiton - Bourgneuf" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8774124.0"^^xsd:float .
+
+ex:Train_Stations_Europe_57 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 57 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "43.616667"^^xsd:float ;
+    ex:longitude "1.35"^^xsd:float ;
+    ex:name "Colomiers" ;
+    ex:name_norm "Colomiers" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_58 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 58 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "43.603734"^^xsd:float ;
+    ex:longitude "1.334221"^^xsd:float ;
+    ex:name "Colomiers" ;
+    ex:name_norm "Colomiers" ;
+    ex:parent_station_id "57.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761146.0"^^xsd:float .
+
+ex:Train_Stations_Europe_59 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 59 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "43.616306"^^xsd:float ;
+    ex:longitude "1.314116"^^xsd:float ;
+    ex:name "Colomiers Lycée International" ;
+    ex:name_norm "Colomiers Lycee International" ;
+    ex:parent_station_id "57.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761192.0"^^xsd:float .
+
+ex:Train_Stations_Europe_6 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 6 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "44.08871"^^xsd:float ;
+    ex:longitude "6.222982"^^xsd:float ;
+    ex:name "Digne-les-Bains" ;
+    ex:name_norm "Digne-les-Bains" ;
+    ex:parent_station_id "4.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775149.0"^^xsd:float .
+
+ex:Train_Stations_Europe_60 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 60 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "43.533333"^^xsd:float ;
+    ex:longitude "1.533333"^^xsd:float ;
+    ex:name "Labège" ;
+    ex:name_norm "Labege" ;
+    ex:time_zone "Europe/Paris" .
+
+ex:Train_Stations_Europe_61 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 61 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "43.547361"^^xsd:float ;
+    ex:longitude "1.512978"^^xsd:float ;
+    ex:name "Labège Innopole" ;
+    ex:name_norm "Labege Innopole" ;
+    ex:parent_station_id "60.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761200.0"^^xsd:float .
+
+ex:Train_Stations_Europe_62 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 62 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "43.530537"^^xsd:float ;
+    ex:longitude "1.532921"^^xsd:float ;
+    ex:name "Labège Village" ;
+    ex:name_norm "Labege Village" ;
+    ex:parent_station_id "60.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761202.0"^^xsd:float .
+
+ex:Train_Stations_Europe_63 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 63 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "47.266667"^^xsd:float ;
+    ex:longitude "0.466667"^^xsd:float ;
+    ex:name "Azay-le-Rideau Mairie" ;
+    ex:name_norm "Azay-le-Rideau Mairie" ;
+    ex:parent_station_id "5083.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8711029.0"^^xsd:float .
+
+ex:Train_Stations_Europe_64 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 64 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "44.466667"^^xsd:float ;
+    ex:longitude "1.233333"^^xsd:float ;
+    ex:name "Albas" ;
+    ex:name_norm "Albas" ;
+    ex:parent_station_id "9007.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8761375.0"^^xsd:float .
+
+ex:Train_Stations_Europe_7 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 7 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station false ;
+    ex:latitude "43.144935"^^xsd:float ;
+    ex:longitude "6.068766"^^xsd:float ;
+    ex:name "La Crau" ;
+    ex:name_norm "La Crau" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775561.0"^^xsd:float .
+
+ex:Train_Stations_Europe_8 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 8 ;
+    ex:is_airport false ;
+    ex:is_city true ;
+    ex:is_main_station false ;
+    ex:latitude "43.703854"^^xsd:float ;
+    ex:longitude "-0.258269"^^xsd:float ;
+    ex:name "Aire-sur-l’Adour" ;
+    ex:name_norm "Aire-sur-l'Adour" ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8767104.0"^^xsd:float .
+
+ex:Train_Stations_Europe_9 a ex:Train_Stations_Europe ;
+    ex:cercanias_is_enabled false ;
+    ex:country "FR" ;
+    ex:entur_is_enabled false ;
+    ex:id 9 ;
+    ex:is_airport false ;
+    ex:is_city false ;
+    ex:is_main_station true ;
+    ex:latitude "43.65813"^^xsd:float ;
+    ex:longitude "7.14864"^^xsd:float ;
+    ex:name "Cagnes-sur-Mer" ;
+    ex:name_norm "Cagnes-sur-Mer" ;
+    ex:parent_station_id "5768.0"^^xsd:float ;
+    ex:time_zone "Europe/Paris" ;
+    ex:uic "8775632.0"^^xsd:float .
+
